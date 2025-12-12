@@ -1,8 +1,8 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Mubien Work Page Scroll Animation | Codegrid",
-  description: "Mubien Work Page Scroll Animation | Codegrid",
+  title: "Mubien Work Page Scroll Animation",
+  description: "Mubien Work Page Scroll Animation",
 };
 
 export default function RootLayout({ children }) {
